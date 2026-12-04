@@ -3,12 +3,12 @@
     "gecko": {
       "id": "eas4tbsync@nielbuys.fork",
       "strict_min_version": "136.0",
-      "strict_max_version": "160.*"
+      "strict_max_version": "180.*"
     }
   },
   "manifest_version": 2,
   "name": "__MSG_extensionName__",
-  "version": "4.18.11",
+  "version": "4.18.12",
   "author": "John Bieling",
   "homepage_url": "https://github.com/NielBuys/EAS-4-TbSync",
   "default_locale": "en-US",
